@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+requests
+streamlit
+pydantic
+pytest
+pytest-mock

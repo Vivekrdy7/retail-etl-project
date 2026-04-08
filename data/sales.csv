@@ -1,0 +1,5 @@
+order_id,order_date,store_id,product_id,category,quantity,unit_price
+1,2024-01-01,101,201,Electronics,2,500
+2,2024-01-02,102,202,Clothing,1,1000
+3,2024-01-03,101,203,Grocery,-1,200
+4,2024-01-04,103,204,Electronics,3,
